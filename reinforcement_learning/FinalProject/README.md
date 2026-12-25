@@ -1,7 +1,6 @@
 # CSCN8020RL
 Reinforcement Learning Project Report for Stock Market Forecast App: RL-DDQN, SARSA, and Q-Learning
 Author: Tessa Nejla Ayvazoğlu
-Student ID: 8686601
 Date: 16/08/2024
 
 I. DDQN: Detailed Analysis

@@ -5,7 +5,7 @@
 Each agent learns when to buy, sell or hold from daily price data. The project looks at how
 exploration policy and hyperparameters change what the agent learns.
 
-> Final project for CSCN8020 Reinforcement Learning at Conestoga College, 2024. For learning only, not financial advice.
+> For learning only, not financial advice.
 
 ## What is inside
 

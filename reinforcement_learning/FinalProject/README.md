@@ -1,4 +1,4 @@
-# CSCN8020RL
+# RL Stock Trading
 Reinforcement Learning Project Report for Stock Market Forecast App: RL-DDQN, SARSA, and Q-Learning
 Author: Tessa Nejla Ayvazoğlu
 Date: 16/08/2024
@@ -93,6 +93,6 @@ THANK YOU!
 
 Contact info:https://www.linkedin.com/in/tessa-nejla-ayvazoglu/
                       nejlayvazoglu@gmail.com
-                      https://github.com/TessaAyv79/CSCN8020RL
+                      https://github.com/TessaAyv79/rl-stock-trading
 
 PorFolio: https://portfolio-eight-bice-81.vercel.app/personal.html

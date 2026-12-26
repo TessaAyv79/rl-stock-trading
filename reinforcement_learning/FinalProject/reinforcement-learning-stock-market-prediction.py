@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# # Reinforcement Learning Programming - CSCN8020
+# # Reinforcement Learning Programming
 # # Tessa Ayvazoglu
 # # 21/07/2024
 # # ============================================================================================
@@ -22,7 +22,7 @@ import os
 
 
 # Load dataframe
-nvda_df1 = pd.read_csv(r'C:\Users\Admin\Documents\MLAI\CSCN8020RL\reinforcement_learning\FinalProject\NVDA_data.csv')
+nvda_df1 = pd.read_csv(r'NVDA_data.csv')
 
 # Convert 'Date' column to datetime
 nvda_df1['Date'] = pd.to_datetime(nvda_df1['Date'])
@@ -1012,7 +1012,7 @@ ax1.plot()
 
 # # Main program
 # def main():
-#     file_path = r'C:\Users\Admin\Documents\MLAI\CSCN8020\NVDA_data.csv'
+#     file_path = r'NVDA_data.csv'
 
 #     if not os.path.exists(file_path):
 #         raise FileNotFoundError(f"{file_path} not found.")

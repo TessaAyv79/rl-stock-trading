@@ -1,5 +1,7 @@
 # Reinforcement Learning for Stock Trading
 
+[Project brief (PDF)](https://tessaayv79.github.io/briefs/rl-trading.pdf) · [Portfolio](https://tessaayv79.github.io)
+
 **Comparing Q-Learning, SARSA, DQN and Double DQN agents on historical stock prices.**
 
 Each agent learns when to buy, sell or hold from daily price data. The project looks at how
